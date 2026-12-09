@@ -12,7 +12,7 @@ class SaveNoteTool {
     this.clock = clock;
     this.name = 'save_note';
     this.description = "Keep a short note in this module's notes.";
-    this.inputSchema = { type: 'object', properties: { text: { type: 'string' } }, required: ['text'] };
+    this.inputSchema = { type: 'object', properties: { text: { type: 'string', description: 'the note, one or two sentences' } }, required: ['text'] };
     this.readOnly = false;
   }
 

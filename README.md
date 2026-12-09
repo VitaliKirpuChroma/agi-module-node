@@ -78,7 +78,7 @@ Two steps, nothing else changes:
        this.clock = clock;
        this.name = 'weather';
        this.description = 'The weather in a city today.';
-       this.inputSchema = { type: 'object', properties: { city: { type: 'string' } }, required: ['city'] };
+       this.inputSchema = { type: 'object', properties: { city: { type: 'string', description: 'the city, like Helsinki' } }, required: ['city'] };
        this.readOnly = true;        // it only looks
      }
 
